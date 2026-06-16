@@ -1,3 +1,3 @@
 # OJT-project
 This is my first Git repository
-saving otj project detail
+saving otj project details 
